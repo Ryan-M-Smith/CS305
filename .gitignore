@@ -1,0 +1,25 @@
+.vscode/
+*.zip
+.DS_Store
+
+# .NET / Visual Studio build output
+**/bin/
+**/obj/
+.vs/
+
+# Native build output
+*.o
+*.obj
+*.out
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Test and coverage output
+.coverage
+htmlcov/
+.pytest_cache/

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StateChart", "StateChart\StateChart.csproj", "{E17A8111-5E56-4037-9DC9-D866F6C7F4DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E17A8111-5E56-4037-9DC9-D866F6C7F4DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E17A8111-5E56-4037-9DC9-D866F6C7F4DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E17A8111-5E56-4037-9DC9-D866F6C7F4DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E17A8111-5E56-4037-9DC9-D866F6C7F4DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
